@@ -3,8 +3,14 @@
   "checkpoint_id": "586e64acb1d8",
   "strategy": "manual-commit",
   "branch": "master",
-  "checkpoints_count": 1,
+  "checkpoints_count": 2,
   "files_touched": [
+    "report/report.md",
+    "src/ensemble.py",
+    "src/run_transformer_all_folds.sh",
+    "src/stat_features.py",
+    "src/train_baseline.py",
+    "src/train_transformer.py",
     "src/utils.py"
   ],
   "sessions": [
@@ -14,13 +20,20 @@
       "compact_transcript": "/58/6e64acb1d8/0/transcript.jsonl",
       "content_hash": "/58/6e64acb1d8/0/content_hash.txt",
       "prompt": "/58/6e64acb1d8/0/prompt.txt"
+    },
+    {
+      "metadata": "/58/6e64acb1d8/1/metadata.json",
+      "transcript": "/58/6e64acb1d8/1/full.jsonl",
+      "compact_transcript": "/58/6e64acb1d8/1/transcript.jsonl",
+      "content_hash": "/58/6e64acb1d8/1/content_hash.txt",
+      "prompt": "/58/6e64acb1d8/1/prompt.txt"
     }
   ],
   "token_usage": {
-    "input_tokens": 15852,
+    "input_tokens": 835231,
     "cache_creation_tokens": 0,
-    "cache_read_tokens": 342784,
-    "output_tokens": 6262,
-    "api_call_count": 13
+    "cache_read_tokens": 14343808,
+    "output_tokens": 18929,
+    "api_call_count": 31
   }
 }
