@@ -1,0 +1,1 @@
+请参考 @report/report.md 中的八、完整解决路线中 阶段 1：Baseline（快速跑通，建立下界）的说明，进行相关的代码撰写。代码保存在 @src/train_baseline.py 中。
