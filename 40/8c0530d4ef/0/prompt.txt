@@ -1,0 +1,16 @@
+我现在想运行 @src/run_ensemble.sh ，都有什么参数可以选择
+
+---
+
+需要 ≥2 个基模型 是什么意思
+
+---
+
+bash src/run_ensemble.sh --use_rank_avg，可能会出现运行特别慢的情况吗？请检查一下关键参数是否需要优化。
+
+---
+
+运行 nohup bash src/run_transformer_all_folds.sh microsoft/deberta-v3-large \
+    --max_len 1024 --epochs 4 --awp --use_prompt \
+    --batch_size 2 --grad_accum 8 \
+    > outputs/transformer/logs/run_large.log 2>&1 &之后，出现了 @outputs/transformer/logs/run_large.log 中的报错，是什么原因？
