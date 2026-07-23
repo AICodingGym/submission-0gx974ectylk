@@ -113,7 +113,7 @@ from utils import (SCORE_MIN, SCORE_MAX, CLASSES, N_CLASSES,
 
 model = sys.argv[1]
 alias = model_alias(model)
-base = os.path.dirname(os.path.dirname(os.path.abspath(sys.argv[2])))
+base = os.path.dirname(os.path.abspath(sys.argv[2]))
 out_root = os.path.join(base, "outputs", "transformer", alias)
 
 DATA = os.path.join(base, "data")
