@@ -1,0 +1,39 @@
+请阅读 CLAUDE.md，并严格按照其中要求工作。
+
+首先不要写代码。
+
+请完成以下任务：
+
+1. 阅读：
+@data/description.md
+@data/train.csv
+@data/test.csv
+@data/sample_submission.csv
+
+2. 分析：
+- 数据字段
+- 样本数量
+- 标签分布
+- 文本长度分布
+- 是否存在类别不均衡
+- 评分规则可能来源
+
+3. 给出完整解决路线，包括：
+- baseline模型
+- 高分模型方案
+- 实验顺序
+- 可能提升leaderboard的方法
+
+暂时只输出分析报告。
+
+---
+
+将上述内容保存到 @report/report.md 文件中。
+
+---
+
+这个报告中包含有EDA步骤吗？
+
+---
+
+补充一下吧

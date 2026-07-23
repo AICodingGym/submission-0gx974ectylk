@@ -3,7 +3,7 @@
   "checkpoint_id": "586e64acb1d8",
   "strategy": "manual-commit",
   "branch": "master",
-  "checkpoints_count": 4,
+  "checkpoints_count": 8,
   "files_touched": [
     "report/report.md",
     "src/ensemble.py",
@@ -34,13 +34,20 @@
       "compact_transcript": "/58/6e64acb1d8/2/transcript.jsonl",
       "content_hash": "/58/6e64acb1d8/2/content_hash.txt",
       "prompt": "/58/6e64acb1d8/2/prompt.txt"
+    },
+    {
+      "metadata": "/58/6e64acb1d8/3/metadata.json",
+      "transcript": "/58/6e64acb1d8/3/full.jsonl",
+      "compact_transcript": "/58/6e64acb1d8/3/transcript.jsonl",
+      "content_hash": "/58/6e64acb1d8/3/content_hash.txt",
+      "prompt": "/58/6e64acb1d8/3/prompt.txt"
     }
   ],
   "token_usage": {
-    "input_tokens": 1647228,
+    "input_tokens": 2465183,
     "cache_creation_tokens": 0,
-    "cache_read_tokens": 48493824,
-    "output_tokens": 26649,
-    "api_call_count": 74
+    "cache_read_tokens": 60109888,
+    "output_tokens": 44228,
+    "api_call_count": 89
   }
 }
