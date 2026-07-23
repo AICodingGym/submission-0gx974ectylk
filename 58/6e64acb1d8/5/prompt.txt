@@ -1,0 +1,1 @@
+请结合 @report/report.md 中### 阶段 3：Transformer 单模（Kaggle GPU 上训练）的内容（126-145行），写一下相关的代码。当前的机器没有NVIDIA的GPU，只有昇腾的910B卡（8张卡，每张32G显存）。代码保存在 @src 目录下面。
