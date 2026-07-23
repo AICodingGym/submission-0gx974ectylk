@@ -1,0 +1,9 @@
+“请帮我搭建这个项目的核心工具库 src/utils.py。
+
+读取 train.csv 数据，打印数据分布（Score 1-6 的占比、缺失值情况、文本长度分位数等）。
+
+在 src/utils.py 中实现评估函数 compute_qwk(y_true, y_pred)，支持连续值离散化。
+
+实现一个基于 scipy.optimize.minimize (Nelder-Mead) 的阈值优化类 OptimizedRounder，用于寻找将连续回归预测值转换为 1-6 整数预测时能使 QWK 最大化的 5 个截断阈值。
+
+创建一个测试脚本 tests/test_utils.py 并运行它，确保 QWK 计算和阈值优化器能正常运行并无 Bug。”
